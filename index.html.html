@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mickal Pun </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: white;
+        }
+
+        /* Header */
+        header {
+            background-color: #1f1f1f;
+            padding: 15px;
+            text-align: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+        }
+
+        header h2 {
+            margin: 5px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: lightblue;
+        }
+
+        /* Sections */
+        section {
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 32px;
+        }
+
+        h2 {
+            color: lightblue;
+        }
+
+        /* Hero */
+        .hero img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+        }
+
+        /* Skills */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .skill-box {
+            background-color: #1f1f1f;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .skill-box:hover {
+            background-color: #2a2a2a;
+        }
+
+        /* Projects */
+        .project-box {
+            background-color: #1f1f1f;
+            margin: 10px;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .project-box:hover {
+            background-color: #2a2a2a;
+        }
+
+        /* Contact */
+        .contact a {
+            display: inline-block;
+            background-color: lightblue;
+            color: black;
+            padding: 10px 15px;
+            margin: 10px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .contact a:hover {
+            background-color: deepskyblue;
+        }
+
+        footer {
+            background-color: #1f1f1f;
+            padding: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Mickal Pun</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <img src="screenshot-1772083950262.png" alt="my photo">
+    <h1>Mickal Pun</h1>
+    <p>:Student • Beginner Web Developer</p>
+    <p>:Email: mickalwizard@gmail.com</p>
+    <p>:Phone: +977-9700130123</p>
+    <p>:Location: Kathmandu, Nepal</p>
+</section>
+
+<!-- About Section -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello my name is MICKAL PUN and i am currently Bachelor first semester student. I am studing many courses of bit in NCMT college.
+        I am interested in programming and technology. I enjoy creating simple
+        websites using HTML and CSS. My goal is to improve my skills and
+        become a professional web-developer in the future.
+    </p>
+</section>
+
+<!-- Skills Section -->
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+
+        <div class="skill-box">
+            <h3>Web Development</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Basic Responsive Design</li>
+            </ul>
+        </div>
+
+        <div class="skill-box">
+            <h3>Programming</h3>
+            <ul>
+                <li>C++</li>
+                <li>Basic JavaScript</li>
+            </ul>
+        </div>
+
+        <div class="skill-box">
+            <h3>Tools</h3>
+            <ul>
+                <li>VS Code</li>
+                <li>GitHub</li>
+                <li>MS Office</li>
+            </ul>
+        </div>
+
+        <div class="skill-box">
+            <h3>Other Skills</h3>
+            <ul>
+                <li>Problem Solving</li>
+                <li>Communication</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-box">
+        <h3>Simple Calculator</h3>
+        <p>A basic calculator project created using HTML and simple logic.</p>
+    </div>
+
+    <div class="project-box">
+        <h3>College Website Design</h3>
+        <p>A simple website layout design made as a college assignment.</p>
+    </div>
+
+    <div class="project-box">
+        <h3>Personal Portfolio</h3>
+        <p>This personal portfolio website created using only HTML and CSS.</p>
+    </div>
+
+</section>
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+
+    <a href="https://wa.me/9779700130123" target="_Mickalpun">
+        Chat with me on WhatsApp
+    </a>
+
+    <a href="mailto:mickalwizard@gmail.com">
+        Send Email
+    </a>
+
+    <a href="https://www.instagram.com">
+         chat with me on instagram
+    </a>
+</section>
+
+<footer>
+    $ 2026 Mickal Pun
+</footer>
+
+</body>
+</html>
